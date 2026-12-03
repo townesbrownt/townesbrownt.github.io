@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Townes J Brown-Tomas — Electrical Engineering student at Texas State University. Resume, professional profiles, and engineering projects.">
+  <meta name="theme-color" content="#14243a">
+  <title>Townes J Brown-Tomas | Electrical Engineering</title>
+  <style>
+    :root { color-scheme: light; --navy:#14243a; --blue:#1f5f91; --ink:#182230; --muted:#5c6876; --line:#dce3ea; --paper:#f4f7fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    a { color:var(--blue); text-underline-offset:3px; }
+    a:focus-visible { outline:3px solid #e6a23c; outline-offset:3px; border-radius:4px; }
+    .wrap { width:min(900px, calc(100% - 32px)); margin:0 auto; padding:38px 0 56px; }
+    header { background:var(--navy); color:white; border-radius:20px; padding:34px clamp(22px,5vw,48px); }
+    .eyebrow { margin:0 0 8px; color:#c4d7e8; font-size:.82rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(2rem,6vw,3.2rem); line-height:1.1; letter-spacing:-.035em; }
+    .subtitle { margin:14px 0 0; color:#e1eaf2; font-size:1.08rem; }
+    .meta { margin:8px 0 0; color:#bdccda; font-size:.94rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .button { display:inline-block; border:1px solid #d9e5ef; border-radius:9px; padding:10px 15px; color:white; text-decoration:none; font-weight:650; }
+    .button.primary { background:white; color:var(--navy); border-color:white; }
+    main { display:grid; gap:20px; margin-top:22px; }
+    section { background:white; border:1px solid var(--line); border-radius:16px; padding:24px clamp(19px,4vw,30px); }
+    h2 { margin:0 0 15px; color:var(--navy); font-size:1.22rem; letter-spacing:-.01em; }
+    .links { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .link-card { display:block; border:1px solid var(--line); border-radius:11px; padding:14px 15px; text-decoration:none; color:var(--ink); background:#fff; }
+    .link-card:hover { border-color:#8aaac4; background:#f8fbfd; }
+    .link-card strong { display:block; color:var(--blue); margin-bottom:2px; }
+    .link-card span { display:block; color:var(--muted); font-size:.9rem; }
+    .project { padding:15px 0; border-top:1px solid var(--line); }
+    .project:first-of-type { border-top:0; padding-top:0; }
+    .project h3 { margin:0 0 4px; font-size:1.02rem; }
+    .project p { margin:4px 0 8px; color:var(--muted); }
+    .tag { display:inline-block; margin:4px 5px 0 0; padding:3px 8px; border-radius:99px; background:#edf3f8; color:#35536c; font-size:.78rem; }
+    .contact { display:flex; flex-wrap:wrap; gap:12px 22px; }
+    footer { padding:20px 6px 0; color:var(--muted); font-size:.84rem; text-align:center; }
+    @media (max-width:560px) { .wrap{width:min(100% - 22px,900px);padding-top:14px} header{border-radius:14px} section{border-radius:13px} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">Electrical Engineering</p>
+      <h1>Townes J Brown-Tomas</h1>
+      <p class="subtitle">Texas State University · Micro and Nano Devices</p>
+      <p class="meta">B.S. Electrical Engineering · Expected December 2026</p>
+      <div class="actions">
+        <a class="button primary" href="https://drive.google.com/file/d/1oMBYDhMtm9TTv_x4b08aqvmR1rEhpqOr/view?usp=sharing" target="_blank" rel="noopener">View resume (PDF)</a>
+        <a class="button" href="mailto:townes.brownt@gmail.com">Email me</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Professional profiles</h2>
+        <div class="links">
+          <a class="link-card" href="https://www.linkedin.com/in/townes-brown-tomas/" target="_blank" rel="noopener">
+            <strong>LinkedIn</strong><span>Professional background and connections</span>
+          </a>
+          <a class="link-card" href="https://app.joinhandshake.com/profiles/townes-brown-tomas" target="_blank" rel="noopener">
+            <strong>Handshake</strong><span>Early-career profile and recruiting</span>
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Featured project</h2>
+        <div class="project">
+          <h3>Foundation Monitoring System</h3>
+          <p>Senior Design · Texas State University</p>
+          <p>Senior design project page hosted by the Ingram School of Engineering, including the university project overview and poster.</p>
+          <a href="https://www.engineering.txst.edu/senior-design/prior-events/2026-spring/sdd-spring-2026/e1-02.html" target="_blank" rel="noopener">View official Texas State Senior Design Day project →</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected engineering projects</h2>
+        <div class="project">
+          <h3>Processing Engine</h3>
+          <p>SystemVerilog HDL · Modular processing-engine architecture with instruction ROM, registers, execution control, a shared 256-bit data bus, integer arithmetic, and 4 × 4 matrix operations. Verified with testbenches and Vivado simulation.</p>
+          <span class="tag">SystemVerilog</span><span class="tag">Vivado</span><span class="tag">Digital design</span>
+        </div>
+        <div class="project">
+          <h3>8-Bit CMOS Ripple Carry Adder</h3>
+          <p>VLSI Design · Designed an 8-bit CMOS ripple carry adder in Microwind at a 1 V supply using a standard cell library developed in previous labs.</p>
+          <span class="tag">CMOS</span><span class="tag">Microwind</span><span class="tag">VLSI</span>
+        </div>
+        <div class="project">
+          <h3>Sensor Analysis and Visualization Dashboard</h3>
+          <p>Python / Streamlit · Dashboard for multi-sensor CSV logs with configurable test windows, quality filters, sensor-drift analysis, MAE/RMSE evaluation, interactive plots, and data exports.</p>
+          <span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Data analysis</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <div class="contact">
+          <a href="mailto:townes.brownt@gmail.com">townes.brownt@gmail.com</a>
+          <span>Austin, Texas</span>
+        </div>
+      </section>
+    </main>
+    <footer>
+      This page is a personal professional profile. Resume and external profile links are hosted by their respective services.
+    </footer>
+  </div>
+</body>
+</html>
