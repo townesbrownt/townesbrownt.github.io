@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Townes J Brown-Tomas — Electrical Engineering student at Texas State University. Semiconductor devices, cleanroom laboratory experience, digital design, and engineering projects.">
+  <meta name="description" content="Townes J Brown-Tomas — Electrical engineering graduate, Texas State University (B.S., Dec. 2026). Semiconductor devices, digital design and verification, RF signal processing, and engineering projects.">
   <meta name="theme-color" content="#1f242b">
   <meta property="og:title" content="Townes J Brown-Tomas | Electrical Engineering">
   <meta property="og:description" content="Semiconductor devices, cleanroom lab work, digital design, and the Foundation Monitoring System senior design project.">
@@ -135,7 +135,7 @@
       <div class="wafer" aria-hidden="true"></div>
       <h1>Townes J<br>Brown-Tomas</h1>
       <p class="lede">B.S. Electrical Engineering, Micro and Nano Devices, at Texas State University.</p>
-      <p class="meta">Applied Mathematics minor. Graduating December 2026.</p>
+      <p class="meta">Applied Mathematics minor. Graduated December 2026.</p>
       <div class="actions">
         <a class="btn primary" href="Townes-Brown-Tomas-Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
         <a class="btn" href="townes-brown-tomas.vcf" download>Save contact</a>
@@ -163,9 +163,10 @@
       </div>
       <ul class="stack">
         <li>A modular foundation-monitoring system with a design target of <b>1 mm accuracy</b>.</li>
-        <li>Led subsystem testing and data processing.</li>
-        <li>Developed a Python filtering and sensor-fusion pipeline for microcontroller-based sensor measurements.</li>
-        <li>Designed prototype units for concept validation.</li>
+        <li>Built the ground-truth test platform: a stepper-driven lead-screw rig with ESP32-C6 firmware that publishes its reference position over MQTT.</li>
+        <li>Traced sensor noise to the stepper drive and cut it by 59% and 78%.</li>
+        <li>Co-developed the Python filtering pipeline: 99.91% median step amplitude retained, 1.62% held-out position RMSE.</li>
+        <li>Designed and 3D-printed prototype units for concept validation.</li>
       </ul>
       <figure class="award">
         <img src="faculty-choice-award.jpg" width="1280" height="853" loading="lazy" alt="Team E2.02 Ground Control standing with their Faculty Choice awards and Dr. Barrett Bryant, Dean of the College of Science and Engineering, in front of a glass wall in the engineering building">
@@ -176,6 +177,20 @@
     <section class="wrap more" aria-labelledby="more-heading">
       <h2 id="more-heading">More work</h2>
       <ul class="works">
+        <li class="work" style="--c:var(--blue)">
+          <p class="kind">Personal project, in progress since Dec. 2026</p>
+          <h3>RF Drone Sentinel</h3>
+          <p class="desc">A receive-only detector for frequency-hopping drone control links (ExpressLRS) in the 902–928 MHz band. A 256-channel polyphase filter-bank channelizer and CFAR detector find 99–100% of 25 and 200 Hz LoRa bursts at 0 dB SNR in simulation, and a gradient-boosting hop-pattern classifier with a packet-clock gate separates drones from LoRaWAN, RFID and smart-meter traffic: alerts in 14 of 14 drone scenes at 96% precision. Next: a fixed-point FPGA channelizer verified bit-exact against the Python model.</p>
+          <p class="skills">Python, DSP, polyphase filter banks, CFAR, machine learning, FPGA</p>
+          <a class="repo" href="https://github.com/townesbrownt/rf-drone-sentinel" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
+        </li>
+        <li class="work" style="--c:var(--teal)">
+          <p class="kind">Personal project, in progress since Dec. 2026</p>
+          <h3>GNSS Interference Hunter</h3>
+          <p class="desc">An open pipeline that detects GPS jamming and spoofing in public ADS-B aircraft data and estimates where the interference comes from. Validated on synthetic jammers planted in real Baltic traffic (0.97 recall, 0.98 precision) and against gpsjam.org; nonlinear least-squares localization reaches a 2.7 km median error with bootstrap-calibrated uncertainty.</p>
+          <p class="skills">Python, DuckDB, Parquet, H3, SciPy, estimation</p>
+          <a class="repo" href="https://github.com/townesbrownt/gnss-interference-hunter" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
+        </li>
         <li class="work" style="--c:var(--gold)">
           <p class="kind">Laboratory experience, Texas State University</p>
           <h3>Semiconductor Devices &amp; Cleanroom Laboratory</h3>
@@ -185,8 +200,8 @@
         <li class="work" style="--c:var(--violet)">
           <p class="kind">VLSI Design, Spring 2026</p>
           <h3>8-Bit CMOS Ripple Carry Adder</h3>
-          <p class="desc">Designed and implemented an 8-bit CMOS ripple carry adder in Microwind at a 1 V supply using a standard cell library developed in previous labs.</p>
-          <p class="skills">CMOS, Microwind, VLSI</p>
+          <p class="desc">With a three-person team, designed an 8-bit ripple carry adder at the transistor level in LTspice and laid it out in Microwind at a 1 V supply, using a standard-cell library built in earlier labs. Worst-case post-layout carry-out delay: 9.10 ns.</p>
+          <p class="skills">CMOS, LTspice, Microwind, VLSI</p>
           <a class="repo" href="https://github.com/townesbrownt/cmos-8bit-ripple-carry-adder" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
         </li>
         <li class="work" style="--c:var(--teal)">
@@ -232,6 +247,7 @@
           <li>Semiconductor processing &amp; characterization</li>
           <li>CMOS and VLSI design</li>
           <li>SystemVerilog &amp; digital verification</li>
+          <li>RF signal processing &amp; detection</li>
           <li>Python data analysis</li>
           <li>Embedded systems &amp; instrumentation</li>
         </ul>
