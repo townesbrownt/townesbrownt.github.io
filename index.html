@@ -177,33 +177,6 @@
     <section class="wrap more" aria-labelledby="more-heading">
       <h2 id="more-heading">More work</h2>
       <ul class="works">
-        <li class="work" style="--c:var(--blue)">
-          <p class="kind">Personal project, in progress since Dec. 2026</p>
-          <h3>RF Drone Sentinel</h3>
-          <p class="desc">A receive-only detector for frequency-hopping drone control links (ExpressLRS) in the 902–928 MHz band. A 256-channel polyphase filter-bank channelizer and CFAR detector find 99–100% of 25 and 200 Hz LoRa bursts at 0 dB SNR in simulation, and a gradient-boosting hop-pattern classifier with a packet-clock gate separates drones from LoRaWAN, RFID and smart-meter traffic: alerts in 14 of 14 drone scenes at 96% precision. Next: a fixed-point FPGA channelizer verified bit-exact against the Python model.</p>
-          <p class="skills">Python, DSP, polyphase filter banks, CFAR, machine learning, FPGA</p>
-          <a class="repo" href="https://github.com/townesbrownt/rf-drone-sentinel" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
-        </li>
-        <li class="work" style="--c:var(--teal)">
-          <p class="kind">Personal project, in progress since Dec. 2026</p>
-          <h3>GNSS Interference Hunter</h3>
-          <p class="desc">An open pipeline that detects GPS jamming and spoofing in public ADS-B aircraft data and estimates where the interference comes from. Validated on synthetic jammers planted in real Baltic traffic (0.97 recall, 0.98 precision) and against gpsjam.org; nonlinear least-squares localization reaches a 2.7 km median error with bootstrap-calibrated uncertainty.</p>
-          <p class="skills">Python, DuckDB, Parquet, H3, SciPy, estimation</p>
-          <a class="repo" href="https://github.com/townesbrownt/gnss-interference-hunter" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
-        </li>
-        <li class="work" style="--c:var(--gold)">
-          <p class="kind">Laboratory experience, Texas State University</p>
-          <h3>Semiconductor Devices &amp; Cleanroom Laboratory</h3>
-          <p class="desc">Characterized silicon dioxide thin films using Filmetrics and ellipsometry, applying the Deal–Grove model to analyze oxide growth. Developed an N-channel MOSFET fabrication process proposal and participated in instructor-guided cleanroom fabrication activities to gain practical exposure to semiconductor processing.</p>
-          <p class="skills">Ellipsometry, Filmetrics, oxide characterization, cleanroom</p>
-        </li>
-        <li class="work" style="--c:var(--violet)">
-          <p class="kind">VLSI Design, Spring 2026</p>
-          <h3>8-Bit CMOS Ripple Carry Adder</h3>
-          <p class="desc">With a three-person team, designed an 8-bit ripple carry adder at the transistor level in LTspice and laid it out in Microwind at a 1 V supply, using a standard-cell library built in earlier labs. Worst-case post-layout carry-out delay: 9.10 ns.</p>
-          <p class="skills">CMOS, LTspice, Microwind, VLSI</p>
-          <a class="repo" href="https://github.com/townesbrownt/cmos-8bit-ripple-carry-adder" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
-        </li>
         <li class="work" style="--c:var(--teal)">
           <p class="kind">SystemVerilog HDL, Spring 2025</p>
           <h3>Processing Engine</h3>
@@ -218,12 +191,39 @@
           <p class="skills">Python, Streamlit, data analysis</p>
           <a class="repo" href="https://github.com/townesbrownt/sensor-analysis-dashboard" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
         </li>
+        <li class="work" style="--c:var(--violet)">
+          <p class="kind">VLSI Design, Spring 2026</p>
+          <h3>8-Bit CMOS Ripple Carry Adder</h3>
+          <p class="desc">With a three-person team, designed an 8-bit ripple carry adder at the transistor level in LTspice and laid it out in Microwind at a 1 V supply, using a standard-cell library built in earlier labs. Worst-case post-layout carry-out delay: 9.10 ns.</p>
+          <p class="skills">CMOS, LTspice, Microwind, VLSI</p>
+          <a class="repo" href="https://github.com/townesbrownt/cmos-8bit-ripple-carry-adder" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
+        </li>
+        <li class="work" style="--c:var(--blue)">
+          <p class="kind">Personal project, in progress since Dec. 2026</p>
+          <h3>RF Drone Sentinel</h3>
+          <p class="desc">A receive-only detector for frequency-hopping drone control links (ExpressLRS) in the 902–928 MHz band. A 256-channel polyphase filter-bank channelizer and CFAR detector find 99–100% of 25 and 200 Hz LoRa bursts at 0 dB SNR in simulation, and a gradient-boosting hop-pattern classifier with a packet-clock gate separates drones from LoRaWAN, RFID and smart-meter traffic: alerts in 14 of 14 drone scenes at 96% precision. Next: a fixed-point FPGA channelizer verified bit-exact against the Python model.</p>
+          <p class="skills">Python, DSP, polyphase filter banks, CFAR, machine learning, FPGA</p>
+          <a class="repo" href="https://github.com/townesbrownt/rf-drone-sentinel" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
+        </li>
+        <li class="work" style="--c:var(--teal)">
+          <p class="kind">Personal project, in progress since Dec. 2026</p>
+          <h3>GNSS Interference Hunter</h3>
+          <p class="desc">An open pipeline that detects GPS jamming and spoofing in public ADS-B aircraft data and estimates where the interference comes from. Validated on synthetic jammers planted in real Baltic traffic (0.97 recall, 0.98 precision) and against gpsjam.org; nonlinear least-squares localization reaches a 2.7 km median error with bootstrap-calibrated uncertainty.</p>
+          <p class="skills">Python, DuckDB, Parquet, H3, SciPy, estimation</p>
+          <a class="repo" href="https://github.com/townesbrownt/gnss-interference-hunter" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
+        </li>
         <li class="work" style="--c:var(--blue)">
           <p class="kind">Personal project, Summer 2026</p>
           <h3>PoolMon Wi-Fi Pool Monitor</h3>
           <p class="desc">Built an ESP8266 monitor that logs water temperature, ultrasonic water level, air temperature, humidity, pressure, and pump flow every 30 seconds and posts them as timestamped JSON over HTTPS. Added one-button field calibration saved to EEPROM and an on-device cache that retries failed uploads so outages don't lose data.</p>
           <p class="skills">ESP8266, Arduino C++, sensors, embedded firmware</p>
           <a class="repo" href="https://github.com/townesbrownt/poolmon" target="_blank" rel="noopener noreferrer">Code and documentation on GitHub</a>
+        </li>
+        <li class="work" style="--c:var(--gold)">
+          <p class="kind">Laboratory experience, Texas State University</p>
+          <h3>Semiconductor Devices &amp; Cleanroom Laboratory</h3>
+          <p class="desc">Characterized silicon dioxide thin films using Filmetrics and ellipsometry, applying the Deal–Grove model to analyze oxide growth. Developed an N-channel MOSFET fabrication process proposal and participated in instructor-guided cleanroom fabrication activities to gain practical exposure to semiconductor processing.</p>
+          <p class="skills">Ellipsometry, Filmetrics, oxide characterization, cleanroom</p>
         </li>
       </ul>
     </section>
